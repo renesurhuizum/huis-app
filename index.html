@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>Hûs ien de Pûs</title>
+  <meta name="claude:search" content="Een 3D-huis om doorheen te lopen en mee te puzzelen: gevelsteen, kleuren en meubels kiezen, ontwerpen bewaren en vergelijken, zonstand bekijken en de bouwfases volgen.">
+  <link rel="icon" href="data:,">
+  <script type="module" crossorigin src="./assets/index-VwuqTkvQ.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-vcMVsoHN.css">
+</head>
+<body>
+  <main id="beeld"></main>
+  <div id="namen" aria-hidden="true"></div>
+  <header id="kop" class="vlak"><h1 id="titel"></h1><p id="versie"></p></header>
+  <div id="loopkop" class="vlak"><span>Rondlopen op ooghoogte</span><button id="stop-lopen" type="button" class="knop donker">Stoppen</button></div>
+  <div id="rechtsboven">
+    <button id="ongedaan" type="button" class="rond vlak" aria-label="Ongedaan maken" title="Ongedaan maken" disabled><svg viewBox="0 0 24 24"><path d="M8 5 4 9l4 4M4 9h10a5 5 0 0 1 0 10h-4"/></svg></button>
+    <button id="opnieuw" type="button" class="rond vlak" aria-label="Opnieuw doen" title="Opnieuw doen" disabled><svg viewBox="0 0 24 24"><path d="m16 5 4 4-4 4M20 9H10a5 5 0 0 0 0 10h4"/></svg></button>
+    <button id="foto" type="button" class="rond vlak" aria-label="Foto maken" title="Foto maken"><svg viewBox="0 0 24 24"><path d="M4 8h4l1.5-2.5h5L16 8h4v11H4z"/><circle cx="12" cy="13" r="3.3"/></svg></button>
+    <button id="kompas" type="button" class="rond vlak" aria-label="Kompas" title="Kompas"><svg viewBox="0 0 24 24"><path d="m12 2 4 10H8z" fill="#b8862f" stroke="none"/><path d="m12 22 4-10H8z" fill="#b9b5aa" stroke="none"/></svg></button>
+  </div>
+  <section id="kaart" class="vlak" aria-live="polite" aria-labelledby="kaart-titel" hidden>
+    <h2 id="kaart-titel"></h2>
+    <button id="kaart-sluit" class="sluit" type="button" aria-label="Sluiten">×</button>
+    <dl id="kaart-regels"></dl>
+    <p id="kaart-opmerking"></p>
+  </section>
+  <p id="hint" class="vlak" role="status">Sleep om te draaien · zoom met twee vingers of het muiswiel · tik voor uitleg</p>
+  <div id="stok" aria-hidden="true"><i></i></div>
+  <div id="onderin"><button id="menu" type="button" class="vlak" aria-expanded="false" aria-controls="paneel">Menu</button><nav id="standpunten" class="vlak" aria-label="Standpunten"></nav></div>
+  <aside id="paneel" aria-labelledby="paneel-titel" hidden>
+    <header><button id="paneel-terug" class="sluit" type="button" aria-label="Terug naar menu">‹</button><h2 id="paneel-titel"></h2><button id="paneel-sluit" class="sluit" type="button" aria-label="Paneel sluiten">×</button></header>
+    <div id="paneel-inhoud"></div>
+  </aside>
+  <p id="melding" hidden></p>
+</body>
+</html>
